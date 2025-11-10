@@ -1,0 +1,1 @@
+export default function Cancel(){return <h2>❌ Payment Canceled</h2>}
